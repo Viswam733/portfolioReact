@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+/* 
+header ul li{
+    @apply px-5
+}
+.bg-primary{
+    background:#7F00FF ;
+}
+.bg-secondary{
+    background: #00008B
+}
+.mobile-nav{
+    @apply fixed top-0 left-0  w-full 
+}
+.mobile-nav  li{
+    @apply w-full h-full text-center  border-b-2
+}
+.name{
+    width: 400px;
+    height: 400px;
+    border-radius:50% ;
+    border:5px solid white
+}
+.projects{
+    @apply absolute inset-0 flex justify-center items-center bg-[#16325B] opacity-0 duration-500 hover:opacity-100
+} */
+/* index.css */
+/* #ECF0F1 */
+
+.projects{
+    @apply absolute inset-0 flex justify-center items-center bg-[#16325B] opacity-0 duration-500 hover:opacity-100
+}
